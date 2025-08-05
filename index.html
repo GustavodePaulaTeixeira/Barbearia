@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Teixeira</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>Barbearia Teixeira</h1>
+            <nav>
+                <a href="#sobre">Sobre</a>
+                <a href="#beneficios">Benefícios</a>
+                <a href="#agendamento">Agendamento</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="sobre">
+            <div class="container">
+                <h2>A melhor barbearia da região!</h2>
+                <img src="banner.jpg" alt="Interior da barbearia">
+                <p>Fundada em 2010, a Barbearia Teixeira traz para o mercado o que há de melhor para o seu cabelo e barba.</p>
+            </div>
+        </section>
+
+        <section id="beneficios">
+            <div class="container">
+                <h2>Nossos Benefícios</h2>
+                <div class="beneficios-grid">
+                    <ul>
+                        <li>Atendimento Personalizado</li>
+                        <li>Espaço Confortável</li>
+                        <li>Profissionais Qualificados</li>
+                        <li>Ótima Localização</li>
+                    </ul>
+                    <img src="beneficios.jpg" alt="Cliente sendo atendido">
+                </div>
+            </div>
+        </section>
+
+        <section id="agendamento">
+            <div class="container">
+                <h2>Agende seu Horário</h2>
+                <form id="form-agendamento">
+                    <label>
+                        Nome Completo
+                        <input type="text" required placeholder="Seu nome">
+                    </label>
+                    
+                    <label>
+                        Telefone
+                        <input type="tel" required placeholder="(00) 0000-0000">
+                    </label>
+                    
+                    <label>
+                        Serviço
+                        <select required>
+                            <option value="" disabled selected>Selecione</option>
+                            <option>Corte de Cabelo</option>
+                            <option>Barba</option>
+                            <option>Corte + Barba</option>
+                        </select>
+                    </label>
+                    
+                    <label>
+                        Data
+                        <input type="date" required>
+                    </label>
+                    
+                    <label>
+                        Horário (09:00 às 18:00)
+                        <input type="time" min="09:00" max="18:00" required>
+                    </label>
+                    
+                    <button type="submit">Agendar</button>
+                </form>
+                <p id="mensagem-sucesso">Horário agendado com sucesso!</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="ano-atual">2023</span> Barbearia Teixeira</p>
+            <p>Rua São Pedro, 512 - Centro</p>
+            <p>Telefone: (41) 9634-1343</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
